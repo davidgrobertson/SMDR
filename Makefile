@@ -28,8 +28,8 @@ INSTALL_LIBS = /usr/lib
 ##### USERS SHOULD NOT NEED TO MODIFY ANYTHING BELOW THIS LINE #####
 
 export SMDR_ROOT = $(shell pwd)
-export TSIL_DIR = $(SMDR_ROOT)/$(shell ls tsil*.tar.gz | sed -e "s/.tar.gz//")
-export TVIL_DIR = $(SMDR_ROOT)/$(shell ls 3vil*.tar.gz | sed -e "s/.tar.gz//")
+export TSIL_DIR = $(SMDR_ROOT)/$(shell ls TSIL*.tar.gz | sed -e "s/.tar.gz//")
+export TVIL_DIR = $(SMDR_ROOT)/$(shell ls 3VIL*.tar.gz | sed -e "s/.tar.gz//")
 export SMDR_SRC = $(SMDR_ROOT)/src
 export SMDR_APP_SRC = $(SMDR_ROOT)/applications
 
