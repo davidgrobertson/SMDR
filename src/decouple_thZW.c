@@ -42,7 +42,7 @@ SMDR_REAL SMDR_Fthresh (SMDR_REAL x, SMDR_REAL y, SMDR_REAL qq)
   return Ixxy + (x - y/2.) * lnbarx * lnbarx + y * lnbarx * lnbary +
          (4 * x - 2 * y) * lnbarx - 8 * x * lnbary + 
          ((4*x - y) * (4*x - y)/(6 * x)) * (lnbary - lnbarx) -
-         x/3. + (31./6.) * y/ - y * y/(3. * x);
+         x/3. + (31./6.) * y - y * y/(3. * x);
 }
 
 /* --------------------------------------------------------------------- 
@@ -209,9 +209,7 @@ void SMDR_Decouple_thZW (int loopOrder)
                      (4706./81.) * lnbar3T - (1231./27.) * lnbar2T +
                      245.856958 * lnbarT - 109.765121);
 
-  alphaS_dec_result = alphaS_nodec * alpha_S_thresh_corr;
-
-  /* Next two contributions are from eq. (2.15) of 1812.04100,
+  /* Next two contributions are from eq. (2.16) of 1812.04100,
      and equivalent to the earlier paper Bednyakov 1410.7603, eqs. (16)-(17). 
      Quite small. 
   */
@@ -229,6 +227,7 @@ void SMDR_Decouple_thZW (int loopOrder)
       + ((25./18.) * Z/W - 13./9. + (14./9.) * W/Z) * lnbarZ
       + (T/TmW) * lnToW - 49./27. - W/(18.*Z) - (163./216.) * Z/W);
 
+  alphaS_dec_result = alphaS_nodec * alpha_S_thresh_corr;
 
   /* Next few results from 1812.04100 equations (2.13) and (2.14) */
   alpha_thresh_corr = 1.;
