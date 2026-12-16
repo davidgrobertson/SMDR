@@ -1,5 +1,5 @@
                      ********************************
-		           Welcome to SMDR v1.3
+		           Welcome to SMDR v1.31
                      ********************************
 
 Copyright (C) 2019 S.P. Martin and D.G. Robertson
@@ -61,16 +61,22 @@ document as [MR19]):
 
   [MR19] "Standard Model parameters in the tadpole-free pure MSbar scheme" 
          by S.P. Martin and D.G. Robertson,
-         [arXiv:1907.02500].
+         Phys.Rev.D 100 (2019) 7, 073004
+         e-Print: arXiv:1907.02500 [hep-ph]
 
 Other directly relevant papers are:
 
+ [SPM25] "Three-loop corrections to the Fermi decay constant in the 
+         MSbar scheme", Phys.Rev.D 112 (2025) 7, 073002. 
+         e-Print: arXiv:2507.15946 [hep-ph]
+
  [SPM22] "Three-loop QCD corrections to the electroweak boson masses",
-         Stephen P. Martin, e-Print: arXiv:2203.05042
-         
+         Stephen P. Martin, Phys.Rev.D 106 (2022) 1, 013007
+         e-Print: arXiv:2203.05042 [hep-ph]
+
  [SPM17] "Effective potential at three loops", Stephen P. Martin,
-  	 Phys.Rev. D96 (2017) no.9, 096005 e-Print: arXiv:1709.02397
-  	 [hep-ph]
+  	 Phys.Rev. D96 (2017) no.9, 096005 
+         e-Print: arXiv:1709.02397 [hep-ph]
 
   [MR16] "Evaluation of the general 3-loop vacuum Feynman integral",
   	 by S.P. Martin and D.G. Robertson Phys. Rev. D95 (2017) no.1,
@@ -123,7 +129,7 @@ SMDR is available from:
        https://github.com/davidgrobertson/SMDR
        http://www.niu.edu/spmartin/SMDR
 
-Version number: 1.3
+Version number: 1.31
 
 
 ********************************************************************* 
@@ -1174,10 +1180,10 @@ In the paper: arXiv:1907.02500
 by Stephen P. Martin and David G. Robertson,
 Figure 3.3 graphs columns 3, 4, and 5 as a function of column 1.
 
-In the paper: arXiv:2507.?????
+In the paper: arXiv:2507.15946
 "Three-loop corrections to the Fermi decay constant in the MSbar scheme"
 by Stephen P. Martin,
-Figure ??? graphs columns 3, 5, and 8 as a function of column 1.
+Figure 3.1 graphs columns 3, 5, and 8 as a function of column 1.
 
 This program takes two optional command line arguments:
 
@@ -2200,7 +2206,7 @@ Returns GFermi at up to two loops with leading three-loop corrections.
 Based on Deltartilde given in section 3 of arXiv:1907.02500 and its 
 ancillary file Deltartilde.txt, and on 
 "Three-loop corrections to the Fermi decay constant in the MSbar scheme"
-2507.?????.
+2507.15946.
 See also Deltarbar in
 Kniehl and Veretin 1401.1844 eqs (37)-(40) and
 Kniehl, Pikelner, Veretin 1503.02138 eqs (60)-(62). Appendix A.2

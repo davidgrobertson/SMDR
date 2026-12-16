@@ -1,3 +1,21 @@
+November 20, 2026 Version 1.31
+------------------------------
+
+* Fixed error in function SMDR_Fthresh, on line 45 of src/decouple_thZW.c.
+  Thanks to Samir Varna for pointing out the error. 
+
+* In the function SMDR_Decouple_thZW in src/decouple_thZW.c, the assignment
+  alphaS_dec_result = alphaS_nodec * alpha_S_thresh_corr;
+  has been moved to line 230 where it belongs, which is after all of the 
+  corrections to alpha_thresh_corr. Thanks to Samir Varna for pointing out 
+  the error.
+
+* Updated the following files to reflect the latest PDG input values as 
+  of November 2026, as well as correcting the two bugs noted above:
+    ReferenceModel.dat 
+    benchmark_data/ReferenceModel.dat
+    src/smdr_pdg.h
+
 July 15, 2025 Version 1.3
 ---------------------------
 
