@@ -38,11 +38,11 @@ all:	libs apps
 libs:	tsil 3vil smdr 
 
 tsil:
-	test -s $(TSIL_DIR)/tsil.h || gunzip -c tsil*.tar.gz | tar xvf - ;
+	test -s $(TSIL_DIR)/tsil.h || gunzip -c TSIL*.tar.gz | tar xvf - ;
 	+$(MAKE) -C $(TSIL_DIR)
 
 3vil:
-	test -s $(TVIL_DIR)/3vil.h || gunzip -c 3vil*.tar.gz | tar xvf - ;
+	test -s $(TVIL_DIR)/3vil.h || gunzip -c 3VIL*.tar.gz | tar xvf - ;
 	+$(MAKE) -C $(TVIL_DIR)
 
 smdr:   $(SMDR_ROOT)/libtsil.a $(SMDR_ROOT)/lib3vil.a \
