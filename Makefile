@@ -15,7 +15,7 @@
 # GNU C Compiler:
 # ===============
  CC		= gcc
- SMDR_OPT 	= # -Wall
+ SMDR_OPT 	= -std=c99 # -Wall
 #
 ################ INSTALLATION DIRECTORIES ##########################
 # Set these to the locations where you would like to install the
